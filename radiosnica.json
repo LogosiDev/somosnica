@@ -1,0 +1,18 @@
+{
+  "radios": [
+    {
+      "id": 1,
+      "name": "Radio ABC Stereo",
+      "city": "Estelí",
+      "stream": "https://hoth.alonhosting.com:4205/stream",
+      "logo": "assets/logos/abc.png"
+    },
+    {
+      "id": 2,
+      "name": "Stereo Mundo",
+      "city": "Estelí",
+      "stream": "https://ssl.hostingtico.com:8138/smundo2014",
+      "logo": "assets/logos/mundo.png"
+    }
+  ]
+}
